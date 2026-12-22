@@ -1,7 +1,7 @@
 <script setup>
 import PageHero from '../components/PageHero.vue'
 import SectionHeading from '../components/SectionHeading.vue'
-import { cultureTimeline, mountains } from '../data/mountains'
+import { assetUrl, cultureTimeline, mountains } from '../data/mountains'
 </script>
 
 <template>
@@ -10,7 +10,7 @@ import { cultureTimeline, mountains } from '../data/mountains'
       eyebrow="CULTURE & HERITAGE"
       title="文化脉络"
       description="五岳之所以为“岳”，不止因为高度，更因为它们承载了国家礼制、宗教信仰、文人书写与地方生活。"
-      image="/images/songshan.jpg"
+      :image="assetUrl('songshan.jpg')"
     />
 
     <section class="container section">

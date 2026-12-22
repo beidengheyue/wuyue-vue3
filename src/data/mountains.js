@@ -1,3 +1,9 @@
+const base = import.meta.env.BASE_URL
+
+export function assetUrl(file) {
+  return `${base}images/${file}`
+}
+
 export const mountains = [
   {
     id: 'taishan',
@@ -10,7 +16,7 @@ export const mountains = [
     elevation: 1532.7,
     elevationText: '1532.7 m',
     rating: 4.9,
-    image: '/images/taishan.jpg',
+    image: assetUrl('taishan.jpg'),
     tagline: '五岳独尊，旭日东升',
     badge: '世界文化与自然双遗产',
     summary:
@@ -36,7 +42,7 @@ export const mountains = [
     elevation: 2154.9,
     elevationText: '2154.9 m',
     rating: 4.8,
-    image: '/images/huashan.jpg',
+    image: assetUrl('huashan.jpg'),
     tagline: '奇险天下第一山',
     badge: '花岗岩奇峰地貌',
     summary:
@@ -62,7 +68,7 @@ export const mountains = [
     elevation: 1300.2,
     elevationText: '1300.2 m',
     rating: 4.7,
-    image: '/images/hengshan.jpg',
+    image: assetUrl('hengshan.jpg'),
     tagline: '五岳独秀，寿岳绵长',
     badge: '南岳寿文化',
     summary:
@@ -88,7 +94,7 @@ export const mountains = [
     elevation: 2016.1,
     elevationText: '2016.1 m',
     rating: 4.7,
-    image: '/images/hengshan-north.jpg',
+    image: assetUrl('hengshan-north.jpg'),
     tagline: '人天北柱，绝塞名山',
     badge: '悬空寺奇观',
     summary:
@@ -114,7 +120,7 @@ export const mountains = [
     elevation: 1491.7,
     elevationText: '1491.7 m',
     rating: 4.8,
-    image: '/images/songshan.jpg',
+    image: assetUrl('songshan.jpg'),
     tagline: '天地之中，少林禅武',
     badge: '天地之中历史建筑群',
     summary:

@@ -3,6 +3,7 @@ import { onMounted, reactive, ref, watch } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Delete, Location } from '@element-plus/icons-vue'
 import PageHero from '../components/PageHero.vue'
+import { assetUrl } from '../data/mountains'
 import { useMessageStore } from '../stores/message'
 
 const store = useMessageStore()
@@ -92,7 +93,7 @@ onMounted(loadMessages)
       eyebrow="LEAVE A NOTE"
       title="山水留言"
       description="写下你走过的山、想去的山，或者一条给后来者的路线建议。留言通过 RESTful 接口读写，支持表单校验、分页与删除。"
-      image="/images/hengshan.jpg"
+      :image="assetUrl('hengshan.jpg')"
     />
 
     <section class="container message-layout">

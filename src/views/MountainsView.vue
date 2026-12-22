@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { Refresh, Search } from '@element-plus/icons-vue'
 import PageHero from '../components/PageHero.vue'
 import MountainCard from '../components/MountainCard.vue'
+import { assetUrl } from '../data/mountains'
 import { useMountainStore } from '../stores/mountain'
 
 const store = useMountainStore()
@@ -52,7 +53,7 @@ onBeforeUnmount(() => {
       eyebrow="FIVE SACRED MOUNTAINS"
       title="五岳览胜"
       description="泰山雄、华山险、衡山秀、恒山奇、嵩山古。按省份、关键词或海拔快速筛选，找到下一座想出发的山。"
-      image="/images/huashan.jpg"
+      :image="assetUrl('huashan.jpg')"
     />
 
     <section class="container list-section">

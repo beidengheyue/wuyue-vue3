@@ -1,15 +1,19 @@
 <script setup>
-defineProps({
+import { computed } from 'vue'
+
+const props = defineProps({
   eyebrow: { type: String, default: '' },
   title: { type: String, required: true },
   description: { type: String, default: '' },
-  image: { type: String, default: '/images/taishan.jpg' },
+  image: { type: String, default: '' },
   compact: { type: Boolean, default: false },
 })
+
+const imageUrl = computed(() => props.image || `${import.meta.env.BASE_URL}images/taishan.jpg`)
 </script>
 
 <template>
-  <section class="page-hero" :class="{ compact }" :style="{ backgroundImage: `url(${image})` }">
+  <section class="page-hero" :class="{ compact }" :style="{ backgroundImage: `url(${imageUrl})` }">
     <div class="page-hero-mask"></div>
     <div class="container page-hero-inner">
       <p v-if="eyebrow" class="eyebrow">{{ eyebrow }}</p>
